@@ -26,18 +26,20 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/DV-Guide"><img src="https://wesleydegroot.nl/assets/apps/DV-Guide.png" alt="DV Guide icon" width="100" height="100" /></a></td>
-    <td><h4>DV Guide</h4>Dreamlight Valley Guide is a comprehensive mobile application designed to assist villagers in exploring the beautiful and magical world of Dreamlight Valley. The app provides users with all the necess<br /><a href="https://wesleydegroot.nl/apps/DV-Guide">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.png" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
+    <td><h4>XCStrings Translator</h4>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
+
+Open a catalog from the app, Finder, or the Open With<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
   </tr>
 </table>
 
-### [Inspect](https://github.com/0xWDG/Inspect)
+### [Translate](https://github.com/0xWDG/Translate)
 
 
 ## From the blog
 
-**Latest:** [AsyncSequence in Swift](https://wesleydegroot.nl/blog/asyncsequence-in-swift)<br />
-**Discover something different:** [SwiftUI ViewModifiers](https://wesleydegroot.nl/blog/swiftui-viewmodifiers)
+**Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
+**Discover something different:** [If case let](https://wesleydegroot.nl/blog/if-case-let)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

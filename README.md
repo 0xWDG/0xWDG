@@ -26,22 +26,18 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Just-Selfie"><img src="https://wesleydegroot.nl/assets/apps/Just-Selfie.png" alt="Just Selfie icon" width="100" height="100" /></a></td>
-    <td><h4>Just Selfie</h4>Do you also like to make great selfies?
-Then this is the app you're looking for!
-
-Select your filter, and shoot beautiful and perhaps somewhat hilarious selfies!
-Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/apps/Just-Selfie">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="World Of Crime icon" width="100" height="100" /></a></td>
+    <td><h4>World Of Crime</h4>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime">Read more</a></td>
   </tr>
 </table>
 
-### [CachedAsyncImage](https://github.com/0xWDG/CachedAsyncImage)
+### [InjectJS](https://github.com/0xWDG/InjectJS)
 
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [Custom Operators in Swift](https://wesleydegroot.nl/blog/custom-operators-in-swift)
+**Discover something different:** [Easy Publishers](https://wesleydegroot.nl/blog/easy-publishers)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

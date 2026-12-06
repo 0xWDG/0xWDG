@@ -28,8 +28,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="World Of Crime icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><h4>World Of Crime</h4></a>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/DinnerConnect"><img src="https://wesleydegroot.nl/assets/apps/DinnerConnect.png" alt="DinnerConnect icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/DinnerConnect"><h4>DinnerConnect</h4></a>Are you tired of dining alone or always eating at the same places? DinnerConnect is here to spice up your dining experience! Our app connects you with like-minded food enthusiasts looking to share del<br /><a href="https://wesleydegroot.nl/apps/DinnerConnect">Read more</a></td>
   </tr>
 </table>
 
@@ -37,8 +37,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/FilePicker"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="FilePicker icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/FilePicker"><h4>FilePicker</h4></a>FilePicker is a SwiftUI view modifier that allows you to open a file picker and open or save a file from the user's device.<br /><a href="https://github.com/0xWDG/FilePicker">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/InjectJS"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="InjectJS icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/InjectJS"><h4>InjectJS</h4></a>Inject JavaScript to all websites!<br /><a href="https://github.com/0xWDG/InjectJS">Read more</a></td>
   </tr>
 </table>
 
@@ -46,7 +46,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
 
-**Discover something different:** [Using the share sheet to share content](https://wesleydegroot.nl/blog/using-the-share-sheet-to-share-content)
+**Discover something different:** [Why You Should Avoid Using AnyView in SwiftUI](https://wesleydegroot.nl/blog/why-you-should-avoid-anyview-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

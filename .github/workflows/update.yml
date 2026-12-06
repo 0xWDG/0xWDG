@@ -5,23 +5,33 @@ on:
     - cron: "0 6 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update:
     timeout-minutes: 5 # More than 5 minutes is not good.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - name: Run & Deploy
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.0"
+      - name: Update README
         run: |
-          ./update.readme.command
+          swift update.readme.swift
 
       - name: setup github env
         run: |
           git config --global user.name "${GITHUB_ACTOR}"
           git config --global user.email "${GITHUB_ACTOR}@users.noreply.github.com"
 
-      - name: push to Github Pages
+      - name: Push updated README
         run: |
-          git add --all
-          git commit -m "Automatic Deploy action"
-          git push origin HEAD:main --force
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
+            exit 0
+          fi
+          git commit -m "Update README data"
+          git push origin HEAD:main

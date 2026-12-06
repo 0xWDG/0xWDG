@@ -35,14 +35,17 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT}} icon" width="100" height="100" /></a></td>
-    <td><h4>{{HIGHLIGHTEDPROJECT}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT_NAME}} icon" width="100" height="100" /></a></td>
+    <td><h4>{{PROJECT_NAME}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
 **Latest:** {{BLOGPOST}}<br />
+<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL}}" alt="{{BLOG_TITLE}}"></a>
+
+
 **Discover something different:** {{RND_BLOGPOST}}
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.

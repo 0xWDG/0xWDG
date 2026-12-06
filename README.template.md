@@ -22,7 +22,7 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-## Featured work
+## Featured app
 
 <table>
   <tr>
@@ -31,8 +31,14 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
   </tr>
 </table>
 
-### {{HIGHLIGHTEDPROJECT}}
+## Featured project
 
+<table>
+  <tr>
+    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT}} icon" width="100" height="100" /></a></td>
+    <td><h4>{{HIGHLIGHTEDPROJECT}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+  </tr>
+</table>
 
 ## From the blog
 

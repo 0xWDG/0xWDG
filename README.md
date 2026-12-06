@@ -26,20 +26,18 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.png" alt="Surprise Route icon" width="100" height="100" /></a></td>
-    <td><h4>Surprise Route</h4>Surprise Route Generator – Discover New Adventures!
-
-Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aimi<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Workout-Route"><img src="https://wesleydegroot.nl/assets/apps/Workout-Route.png" alt="Workout Route icon" width="100" height="100" /></a></td>
+    <td><h4>Workout Route</h4>Bring your workouts to life with Workout Route. Instead of just numbers, see the actual paths you’ve taken during your runs, walks, hikes, and rides. Workout Route securely reads your workout data fro<br /><a href="https://wesleydegroot.nl/apps/Workout-Route">Read more</a></td>
   </tr>
 </table>
 
-### [Apple-Music-to-Discord](https://github.com/0xWDG/Apple-Music-to-Discord)
+### [text-transformer](https://github.com/0xWDG/text-transformer)
 
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [SwiftUI ViewModifiers](https://wesleydegroot.nl/blog/swiftui-viewmodifiers)
+**Discover something different:** [Focus State in SwiftUI](https://wesleydegroot.nl/blog/focus-state-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

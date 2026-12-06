@@ -22,24 +22,30 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-## Featured work
+## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/PopArt-Stickers"><img src="https://wesleydegroot.nl/assets/apps/PopArt-Stickers.png" alt="PopArt Stickers icon" width="100" height="100" /></a></td>
-    <td><h4>PopArt Stickers</h4>Pop Art is a style of art based on simple, bold images of everyday items, such as soup cans, painted in bright colors, which began in the 1950s in the UK and US.
-
-Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/apps/PopArt-Stickers">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="Apple Music 2 Discord icon" width="100" height="100" /></a></td>
+    <td><h4>Apple Music 2 Discord</h4>Display your Apple Music play status to Discord.
+With Apple Music 2 Discord you can display your current Apple Music play status to Discord.  
+It will show the song name, artist name, album name, and <br /><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord">Read more</a></td>
   </tr>
 </table>
 
-### [WebShell](https://github.com/djyde/WebShell)
+## Featured project
 
+<table>
+  <tr>
+    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT}} icon" width="100" height="100" /></a></td>
+    <td><h4>[Translate](https://github.com/0xWDG/Translate)</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+  </tr>
+</table>
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [Swift Package: NetworkMonitor](https://wesleydegroot.nl/blog/swift-package-networkmonitor)
+**Discover something different:** [Navigation in SwiftUI](https://wesleydegroot.nl/blog/navigation-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

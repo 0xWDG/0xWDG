@@ -22,15 +22,14 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
+<a href="https://wesleydegroot.nl/blog/transactions-in-swiftui"><img src="https://wesleydegroot.nl/assets/socials/transactions-in-swiftui.png" alt="Transactions in SwiftUI"></a>
+
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Hacker-Stickers"><img src="https://wesleydegroot.nl/assets/apps/Hacker-Stickers.png" alt="Hacker Stickers icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Hacker-Stickers"><h4>Hacker Stickers</h4></a>Finally a sticker pack for nerds! Ever in a convo and wish there was a sticker to say x or y?
-We got you covered with over 60 stickers curated by a nerd for a nerd.
-
-Have fun with them….and if you see<br /><a href="https://wesleydegroot.nl/apps/Hacker-Stickers">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="World Of Crime icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><h4>World Of Crime</h4></a>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime">Read more</a></td>
   </tr>
 </table>
 
@@ -38,17 +37,16 @@ Have fun with them….and if you see<br /><a href="https://wesleydegroot.nl/apps
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/TelemetryDeck-Stats"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TelemetryDeck-Stats icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/TelemetryDeck-Stats"><h4>TelemetryDeck-Stats</h4></a>A Swift application for viewing and interacting with the TelemetryDeck API.<br /><a href="https://github.com/0xWDG/TelemetryDeck-Stats">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/FilePicker"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="FilePicker icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/FilePicker"><h4>FilePicker</h4></a>FilePicker is a SwiftUI view modifier that allows you to open a file picker and open or save a file from the user's device.<br /><a href="https://github.com/0xWDG/FilePicker">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-<a href="https://wesleydegroot.nl/blog/transactions-in-swiftui"><img src="https://wesleydegroot.nl/assets/socials/transactions-in-swiftui.png" alt="Transactions in SwiftUI"></a>
 [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
 
-**Discover something different:** [ScrollView Performance in SwiftUI](https://wesleydegroot.nl/blog/scrollview-performance-in-swiftui)
+**Discover something different:** [Using the share sheet to share content](https://wesleydegroot.nl/blog/using-the-share-sheet-to-share-content)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

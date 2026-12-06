@@ -26,10 +26,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="Apple Music 2 Discord icon" width="100" height="100" /></a></td>
-    <td><h4>Apple Music 2 Discord</h4>Display your Apple Music play status to Discord.
-With Apple Music 2 Discord you can display your current Apple Music play status to Discord.  
-It will show the song name, artist name, album name, and <br /><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Image-Actions"><img src="https://wesleydegroot.nl/assets/apps/Image-Actions.png" alt="Image Actions icon" width="100" height="100" /></a></td>
+    <td><h4>Image Actions</h4>Image Actions is a fast, simple way to transform your images using Shortcuts.
+
+Create powerful image workflows you can run with a tap, a widget, or an automation. Instead of opening an editor every ti<br /><a href="https://wesleydegroot.nl/apps/Image-Actions">Read more</a></td>
   </tr>
 </table>
 
@@ -37,15 +37,18 @@ It will show the song name, artist name, album name, and <br /><a href="https://
 
 <table>
   <tr>
-    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT}} icon" width="100" height="100" /></a></td>
-    <td><h4>[Translate](https://github.com/0xWDG/Translate)</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT_NAME}} icon" width="100" height="100" /></a></td>
+    <td><h4>{{PROJECT_NAME}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [Navigation in SwiftUI](https://wesleydegroot.nl/blog/navigation-in-swiftui)
+<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL}}" alt="{{BLOG_TITLE}}"></a>
+
+
+**Discover something different:** [Performance Profiling in Xcode](https://wesleydegroot.nl/blog/performance-profiling-in-xcode)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

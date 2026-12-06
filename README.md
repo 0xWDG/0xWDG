@@ -26,18 +26,20 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Workout-Route"><img src="https://wesleydegroot.nl/assets/apps/Workout-Route.png" alt="Workout Route icon" width="100" height="100" /></a></td>
-    <td><h4>Workout Route</h4>Bring your workouts to life with Workout Route. Instead of just numbers, see the actual paths you’ve taken during your runs, walks, hikes, and rides. Workout Route securely reads your workout data fro<br /><a href="https://wesleydegroot.nl/apps/Workout-Route">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/PopArt-Stickers"><img src="https://wesleydegroot.nl/assets/apps/PopArt-Stickers.png" alt="PopArt Stickers icon" width="100" height="100" /></a></td>
+    <td><h4>PopArt Stickers</h4>Pop Art is a style of art based on simple, bold images of everyday items, such as soup cans, painted in bright colors, which began in the 1950s in the UK and US.
+
+Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/apps/PopArt-Stickers">Read more</a></td>
   </tr>
 </table>
 
-### [text-transformer](https://github.com/0xWDG/text-transformer)
+### [WebShell](https://github.com/djyde/WebShell)
 
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [Focus State in SwiftUI](https://wesleydegroot.nl/blog/focus-state-in-swiftui)
+**Discover something different:** [Swift Package: NetworkMonitor](https://wesleydegroot.nl/blog/swift-package-networkmonitor)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

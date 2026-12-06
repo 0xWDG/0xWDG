@@ -8,6 +8,7 @@
   </p>
 </div>
 
+<!--
 ```swift
 struct Wesley {
     let location = "The Netherlands"
@@ -19,6 +20,8 @@ struct Wesley {
     }
 }
 ```
+-->
+<img src="https://gitpassport.com/card/passport.svg?user=0xWDG&theme=midnight" alt="Passport" />
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 

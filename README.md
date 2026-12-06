@@ -26,10 +26,11 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/iWebTools"><img src="https://wesleydegroot.nl/assets/apps/iWebTools.png" alt="iWebTools icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/iWebTools"><h4>iWebTools</h4></a>This app is a must have for every Web-Developer.
-Ever wished to inspect the HTML/CSS of a website or check its online status?
-This app is your companion for debugging websites, ensuring compliance wit<br /><a href="https://wesleydegroot.nl/apps/iWebTools">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Hacker-Stickers"><img src="https://wesleydegroot.nl/assets/apps/Hacker-Stickers.png" alt="Hacker Stickers icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Hacker-Stickers"><h4>Hacker Stickers</h4></a>Finally a sticker pack for nerds! Ever in a convo and wish there was a sticker to say x or y?
+We got you covered with over 60 stickers curated by a nerd for a nerd.
+
+Have fun with them….and if you see<br /><a href="https://wesleydegroot.nl/apps/Hacker-Stickers">Read more</a></td>
   </tr>
 </table>
 
@@ -37,8 +38,8 @@ This app is your companion for debugging websites, ensuring compliance wit<br />
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/Apple-Music-to-Discord"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Apple-Music-to-Discord icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/Apple-Music-to-Discord"><h4>Apple-Music-to-Discord</h4></a>Apple Music to Discord is a macOS app that syncs your Apple Music listening activity with Discord Rich Presence, showing track info, album art, and playback status in real time.<br /><a href="https://github.com/0xWDG/Apple-Music-to-Discord">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/TelemetryDeck-Stats"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TelemetryDeck-Stats icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/TelemetryDeck-Stats"><h4>TelemetryDeck-Stats</h4></a>A Swift application for viewing and interacting with the TelemetryDeck API.<br /><a href="https://github.com/0xWDG/TelemetryDeck-Stats">Read more</a></td>
   </tr>
 </table>
 
@@ -47,7 +48,7 @@ This app is your companion for debugging websites, ensuring compliance wit<br />
 <a href="https://wesleydegroot.nl/blog/transactions-in-swiftui"><img src="https://wesleydegroot.nl/assets/socials/transactions-in-swiftui.png" alt="Transactions in SwiftUI"></a>
 [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
 
-**Discover something different:** [Building an Asynchronous Button in SwiftUI](https://wesleydegroot.nl/blog/async-buttons-in-swiftui)
+**Discover something different:** [ScrollView Performance in SwiftUI](https://wesleydegroot.nl/blog/scrollview-performance-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 
@@ -58,6 +59,8 @@ Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articl
 <a href="https://twitter.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/0xWDG?logo=x&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on X" /></a>
 <a href="https://github.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/github/followers/0xWDG?logo=github&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on GitHub" /></a>
 
+<!-- 
+# Temporary disabled
 ## By the numbers
 
 <div align="center">
@@ -68,3 +71,4 @@ Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articl
     <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xWDG&layout=compact&hide_border=true" alt="Wesley's most used programming languages" />
   </a>
 </div>
+-->

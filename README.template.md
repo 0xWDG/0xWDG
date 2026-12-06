@@ -22,6 +22,8 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
+<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL_IMAGE}}" alt="{{BLOG_TITLE}}"></a>
+
 ## Featured app
 
 <table>
@@ -42,7 +44,6 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 ## From the blog
 
-<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL_IMAGE}}" alt="{{BLOG_TITLE}}"></a>
 {{BLOGPOST}}
 
 **Discover something different:** {{RND_BLOGPOST}}

@@ -26,22 +26,20 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Just-Selfie"><img src="https://wesleydegroot.nl/assets/apps/Just-Selfie.png" alt="Just Selfie icon" width="100" height="100" /></a></td>
-    <td><h4>Just Selfie</h4>Do you also like to make great selfies?
-Then this is the app you're looking for!
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.png" alt="Surprise Route icon" width="100" height="100" /></a></td>
+    <td><h4>Surprise Route</h4>Surprise Route Generator – Discover New Adventures!
 
-Select your filter, and shoot beautiful and perhaps somewhat hilarious selfies!
-Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/apps/Just-Selfie">Read more</a></td>
+Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aimi<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
   </tr>
 </table>
 
-### [SwiftCronParser](https://github.com/0xWDG/SwiftCronParser)
+### [Apple-Music-to-Discord](https://github.com/0xWDG/Apple-Music-to-Discord)
 
 
 ## From the blog
 
 **Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-**Discover something different:** [iOS App States](https://wesleydegroot.nl/blog/app-states-in-ios)
+**Discover something different:** [SwiftUI ViewModifiers](https://wesleydegroot.nl/blog/swiftui-viewmodifiers)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

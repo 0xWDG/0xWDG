@@ -8,6 +8,7 @@
   </p>
 </div>
 
+<!--
 ```swift
 struct Wesley {
     let location = "The Netherlands"
@@ -19,6 +20,8 @@ struct Wesley {
     }
 }
 ```
+-->
+<img src="https://gitpassport.com/card/passport.svg?user=0xWDG&theme=midnight" alt="Passport" />
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
@@ -28,8 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/DinnerConnect"><img src="https://wesleydegroot.nl/assets/apps/DinnerConnect.png" alt="DinnerConnect icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/DinnerConnect"><h4>DinnerConnect</h4></a>Are you tired of dining alone or always eating at the same places? DinnerConnect is here to spice up your dining experience! Our app connects you with like-minded food enthusiasts looking to share del<br /><a href="https://wesleydegroot.nl/apps/DinnerConnect">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/iWebTools"><img src="https://wesleydegroot.nl/assets/apps/iWebTools.png" alt="iWebTools icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/iWebTools"><h4>iWebTools</h4></a>This app is a must have for every Web-Developer.
+Ever wished to inspect the HTML/CSS of a website or check its online status?
+This app is your companion for debugging websites, ensuring compliance wit<br /><a href="https://wesleydegroot.nl/apps/iWebTools">Read more</a></td>
   </tr>
 </table>
 
@@ -37,8 +42,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/InjectJS"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="InjectJS icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/InjectJS"><h4>InjectJS</h4></a>Inject JavaScript to all websites!<br /><a href="https://github.com/0xWDG/InjectJS">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/GameControllerKit"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="GameControllerKit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/GameControllerKit"><h4>GameControllerKit</h4></a>GameControllerKit is a Swift package that makes it easy to work with game controllers on iOS, macOS, and tvOS. It provides a simple API to connect to game controllers, read input from them, and contro<br /><a href="https://github.com/0xWDG/GameControllerKit">Read more</a></td>
   </tr>
 </table>
 
@@ -46,7 +51,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
 
-**Discover something different:** [Why You Should Avoid Using AnyView in SwiftUI](https://wesleydegroot.nl/blog/why-you-should-avoid-anyview-in-swiftui)
+**Discover something different:** [Swift Package: SecureStorage](https://wesleydegroot.nl/blog/swift-package-securestorage)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

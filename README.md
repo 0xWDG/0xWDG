@@ -26,10 +26,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Image-Actions"><img src="https://wesleydegroot.nl/assets/apps/Image-Actions.png" alt="Image Actions icon" width="100" height="100" /></a></td>
-    <td><h4>Image Actions</h4>Image Actions is a fast, simple way to transform your images using Shortcuts.
-
-Create powerful image workflows you can run with a tap, a widget, or an automation. Instead of opening an editor every ti<br /><a href="https://wesleydegroot.nl/apps/Image-Actions">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/iWebTools"><img src="https://wesleydegroot.nl/assets/apps/iWebTools.png" alt="iWebTools icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/iWebTools"><h4>iWebTools</h4></a>This app is a must have for every Web-Developer.
+Ever wished to inspect the HTML/CSS of a website or check its online status?
+This app is your companion for debugging websites, ensuring compliance wit<br /><a href="https://wesleydegroot.nl/apps/iWebTools">Read more</a></td>
   </tr>
 </table>
 
@@ -37,18 +37,17 @@ Create powerful image workflows you can run with a tap, a widget, or an automati
 
 <table>
   <tr>
-    <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT_NAME}} icon" width="100" height="100" /></a></td>
-    <td><h4>{{PROJECT_NAME}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/Apple-Music-to-Discord"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Apple-Music-to-Discord icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/Apple-Music-to-Discord"><h4>Apple-Music-to-Discord</h4></a>Apple Music to Discord is a macOS app that syncs your Apple Music listening activity with Discord Rich Presence, showing track info, album art, and playback status in real time.<br /><a href="https://github.com/0xWDG/Apple-Music-to-Discord">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-**Latest:** [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)<br />
-<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL}}" alt="{{BLOG_TITLE}}"></a>
+<a href="https://wesleydegroot.nl/blog/transactions-in-swiftui"><img src="https://wesleydegroot.nl/assets/socials/transactions-in-swiftui.png" alt="Transactions in SwiftUI"></a>
+[Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
 
-
-**Discover something different:** [Performance Profiling in Xcode](https://wesleydegroot.nl/blog/performance-profiling-in-xcode)
+**Discover something different:** [Building an Asynchronous Button in SwiftUI](https://wesleydegroot.nl/blog/async-buttons-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

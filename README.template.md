@@ -27,7 +27,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 <table>
   <tr>
     <td width="100"><a href="{{APPLICATION_URL}}"><img src="{{APPLICATION_ICON_URL}}" alt="{{HIGHLIGHTEDAPPLICATION}} icon" width="100" height="100" /></a></td>
-    <td><h4>{{APPLICATION_NAME}}</h4>{{APPLICATION_DESCRIPTION}}<br /><a href="{{APPLICATION_URL}}">Read more</a></td>
+    <td><a href="{{APPLICATION_URL}}"><h4>{{APPLICATION_NAME}}</h4></a>{{APPLICATION_DESCRIPTION}}<br /><a href="{{APPLICATION_URL}}">Read more</a></td>
   </tr>
 </table>
 
@@ -36,15 +36,14 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 <table>
   <tr>
     <td width="100"><a href="{{PROJECT_URL}}"><img src="{{PROJECT_ICON_URL}}" alt="{{PROJECT_NAME}} icon" width="100" height="100" /></a></td>
-    <td><h4>{{PROJECT_NAME}}</h4>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
+    <td><a href="{{PROJECT_URL}}"><h4>{{PROJECT_NAME}}</h4></a>{{PROJECT_DESCRIPTION}}<br /><a href="{{PROJECT_URL}}">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-**Latest:** {{BLOGPOST}}<br />
-<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL}}" alt="{{BLOG_TITLE}}"></a>
-
+<a href="{{BLOG_URL}}"><img src="{{BLOG_SOCIAL_IMAGE}}" alt="{{BLOG_TITLE}}"></a>
+{{BLOGPOST}}
 
 **Discover something different:** {{RND_BLOGPOST}}
 
@@ -57,6 +56,8 @@ Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articl
 <a href="https://twitter.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/0xWDG?logo=x&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on X" /></a>
 <a href="https://github.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/github/followers/0xWDG?logo=github&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on GitHub" /></a>
 
+<!-- 
+# Temporary disabled
 ## By the numbers
 
 <div align="center">
@@ -67,3 +68,4 @@ Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articl
     <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xWDG&layout=compact&hide_border=true" alt="Wesley's most used programming languages" />
   </a>
 </div>
+-->

@@ -33,6 +33,10 @@ private struct ProfileData: Decodable {
         let name: String
         /// Repository URL.
         let url: String
+        /// Repository description.
+        let description: String
+        /// Repository icon URL.
+        let icon: String
     }
 
     /// Latest blog post.
@@ -111,14 +115,31 @@ do {
     let templateURL = URL(fileURLWithPath: "README.template.md")
     var readme = try String(contentsOf: templateURL, encoding: .utf8)
 
+    //
+    let blogSocialImage = {
+        profile.blog.url
+        .replacingOccurrences(of: "/blog/", with: "/assets/socials/")
+        .appending(".png")
+    }()
+
     let replacements = [
+        // Blog-related replacements
         ("{{BLOGPOST}}", "[\(profile.blog.title)](\(profile.blog.url))"),
+        ("{{BLOG_URL}}", profile.blog.url),
+        ("{{BLOG_SOCIAL_IMAGE}}", blogSocialImage),
+        ("{{BLOG_TITLE}}", profile.blog.title),
         ("{{RND_BLOGPOST}}", "[\(profile.randomBlog.title)](\(profile.randomBlog.url))"),
         ("{{HIGHLIGHTEDAPPLICATION}}", profile.app.name),
+        // Application-related replacements
         ("{{APPLICATION_NAME}}", profile.app.name),
         ("{{APPLICATION_URL}}", profile.app.url),
         ("{{APPLICATION_ICON_URL}}", profile.app.icon),
         ("{{APPLICATION_DESCRIPTION}}", String(profile.app.description.prefix(200))),
+        // Project-related replacements
+        ("{{PROJECT_NAME}}", profile.project.name),
+        ("{{PROJECT_URL}}", profile.project.url),
+        ("{{PROJECT_DESCRIPTION}}", String(profile.project.description.prefix(200))),
+        ("{{PROJECT_ICON_URL}}", profile.project.icon),
         ("{{HIGHLIGHTEDPROJECT}}", "[\(profile.project.name)](\(profile.project.url))"),
         ("{{TOTAL_STARS}}", String(stats.stars)),
         ("{{TOTAL_FORKS}}", String(stats.forks))

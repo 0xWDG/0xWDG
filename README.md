@@ -25,14 +25,16 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-<a href="https://wesleydegroot.nl/blog/transactions-in-swiftui"><img src="https://wesleydegroot.nl/assets/socials/transactions-in-swiftui.png" alt="Transactions in SwiftUI"></a>
+<a href="https://wesleydegroot.nl/blog/collection-algorithms-in-swift"><img src="https://wesleydegroot.nl/assets/socials/collection-algorithms-in-swift.png" alt="Useful Collection Algorithms in Swift"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><img src="https://wesleydegroot.nl/assets/apps/default.png" alt="World Of Crime icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/World-Of-Crime"><h4>World Of Crime</h4></a>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Calendo"><img src="https://wesleydegroot.nl/assets/apps/Calendo.png" alt="Calendo icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Calendo"><h4>Calendo</h4></a>Calendo: Your Flexible, Private Calendar
+
+Calendo keeps personal appointments, work meetings, reminders, and family plans together using your device's calendars. Explore month, day, week, year, and co<br /><a href="https://wesleydegroot.nl/apps/Calendo">Read more</a></td>
   </tr>
 </table>
 
@@ -40,16 +42,16 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/CodeEditor"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="CodeEditor icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/CodeEditor"><h4>CodeEditor</h4></a>Macaw - Code editor with syntax highlighting<br /><a href="https://github.com/0xWDG/CodeEditor">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/SimpleNetworking"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="SimpleNetworking icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/SimpleNetworking"><h4>SimpleNetworking</h4></a>Simple networking is a Swift library for handling network requests. It is built on top of URLSession and provides a simple and easy-to-use interface for making network requests. the key features of Si<br /><a href="https://github.com/0xWDG/SimpleNetworking">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-[Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui)
+[Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [Default values for UserDefaults](https://wesleydegroot.nl/blog/default-values-for-userdefaults)
+**Discover something different:** [MacOS Terminal Commands](https://wesleydegroot.nl/blog/macos-terminal-commands)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

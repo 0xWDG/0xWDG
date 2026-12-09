@@ -31,10 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Calendo"><img src="https://wesleydegroot.nl/assets/apps/Calendo.png" alt="Calendo icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Calendo"><h4>Calendo</h4></a>Calendo: Your Flexible, Private Calendar
+    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.png" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
 
-Calendo keeps personal appointments, work meetings, reminders, and family plans together using your device's calendars. Explore month, day, week, year, and co<br /><a href="https://wesleydegroot.nl/apps/Calendo">Read more</a></td>
+Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +51,7 @@ Calendo keeps personal appointments, work meetings, reminders, and family plans 
 
 [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [MacOS Terminal Commands](https://wesleydegroot.nl/blog/macos-terminal-commands)
+**Discover something different:** [Differentiate Without Color](https://wesleydegroot.nl/blog/differentiate-without-color)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

@@ -31,10 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.png" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
-
-Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/HexConquest"><img src="https://wesleydegroot.nl/assets/apps/HexConquest.webp" alt="HexConquest icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/HexConquest"><h4>HexConquest</h4></a>In Hex Conquest, every decision shapes the battlefield. Your goal is simple: conquer more tiles than your opponents. But to win, you’ll need foresight, cunning, and the ability to adapt as the map shi<br /><a href="https://wesleydegroot.nl/apps/HexConquest">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +40,8 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/SimpleNetworking"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="SimpleNetworking icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/SimpleNetworking"><h4>SimpleNetworking</h4></a>Simple networking is a Swift library for handling network requests. It is built on top of URLSession and provides a simple and easy-to-use interface for making network requests. the key features of Si<br /><a href="https://github.com/0xWDG/SimpleNetworking">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/NetworkMonitor"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="NetworkMonitor icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/NetworkMonitor"><h4>NetworkMonitor</h4></a>NetworkMonitor intercepts HTTP and HTTPS traffic made through Foundation's URL loading system and writes concise events to unified logging.<br /><a href="https://github.com/0xWDG/NetworkMonitor">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +49,7 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [Differentiate Without Color](https://wesleydegroot.nl/blog/differentiate-without-color)
+**Discover something different:** [AsyncImage in SwiftUI](https://wesleydegroot.nl/blog/asyncimage-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

@@ -31,8 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/HexConquest"><img src="https://wesleydegroot.nl/assets/apps/HexConquest.webp" alt="HexConquest icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/HexConquest"><h4>HexConquest</h4></a>In Hex Conquest, every decision shapes the battlefield. Your goal is simple: conquer more tiles than your opponents. But to win, you’ll need foresight, cunning, and the ability to adapt as the map shi<br /><a href="https://wesleydegroot.nl/apps/HexConquest">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/iWebTools"><img src="https://wesleydegroot.nl/assets/apps/iWebTools.webp" alt="iWebTools icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/iWebTools"><h4>iWebTools</h4></a>This app is a must have for every Web-Developer.
+Ever wished to inspect the HTML/CSS of a website or check its online status?
+This app is your companion for debugging websites, ensuring compliance wit<br /><a href="https://wesleydegroot.nl/apps/iWebTools">Read more</a></td>
   </tr>
 </table>
 
@@ -40,8 +42,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/NetworkMonitor"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="NetworkMonitor icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/NetworkMonitor"><h4>NetworkMonitor</h4></a>NetworkMonitor intercepts HTTP and HTTPS traffic made through Foundation's URL loading system and writes concise events to unified logging.<br /><a href="https://github.com/0xWDG/NetworkMonitor">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/PreferenceKit"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PreferenceKit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/PreferenceKit"><h4>PreferenceKit</h4></a>PreferenceKit provides a ready-made SwiftUI settings screen with application information, update links, acknowledgements, changelog entries, support feedback, privacy policy links, and developer socia<br /><a href="https://github.com/0xWDG/PreferenceKit">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +51,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [AsyncImage in SwiftUI](https://wesleydegroot.nl/blog/asyncimage-in-swiftui)
+**Discover something different:** [VoiceOver](https://wesleydegroot.nl/blog/voiceover)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

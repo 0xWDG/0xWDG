@@ -31,10 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/iWebTools"><img src="https://wesleydegroot.nl/assets/apps/iWebTools.webp" alt="iWebTools icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/iWebTools"><h4>iWebTools</h4></a>This app is a must have for every Web-Developer.
-Ever wished to inspect the HTML/CSS of a website or check its online status?
-This app is your companion for debugging websites, ensuring compliance wit<br /><a href="https://wesleydegroot.nl/apps/iWebTools">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
+
+Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +42,8 @@ This app is your companion for debugging websites, ensuring compliance wit<br />
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/PreferenceKit"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PreferenceKit icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/PreferenceKit"><h4>PreferenceKit</h4></a>PreferenceKit provides a ready-made SwiftUI settings screen with application information, update links, acknowledgements, changelog entries, support feedback, privacy policy links, and developer socia<br /><a href="https://github.com/0xWDG/PreferenceKit">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/hot-jake.online"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="hot-jake.online icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/hot-jake.online"><h4>hot-jake.online</h4></a>The source code of https://hot-jake.nl<br /><a href="https://github.com/0xWDG/hot-jake.online">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +51,7 @@ This app is your companion for debugging websites, ensuring compliance wit<br />
 
 [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [VoiceOver](https://wesleydegroot.nl/blog/voiceover)
+**Discover something different:** [A Guide to UI Testing in Swift](https://wesleydegroot.nl/blog/ui-testing-in-swift)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

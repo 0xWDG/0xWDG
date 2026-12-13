@@ -31,10 +31,11 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Appsterdam"><img src="https://wesleydegroot.nl/assets/apps/Appsterdam.webp" alt="Appsterdam icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Appsterdam"><h4>Appsterdam</h4></a>
+<strong>Appsterdam</strong> is an extraordinary community that celebrates app makers and fosters collaboration. Here are some key points about this vibrant initiative:
 
-Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
+1. <strong>Volunteer-Driven Co<br /><a href="https://wesleydegroot.nl/apps/Appsterdam">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +43,8 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/hot-jake.online"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="hot-jake.online icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/hot-jake.online"><h4>hot-jake.online</h4></a>The source code of https://hot-jake.nl<br /><a href="https://github.com/0xWDG/hot-jake.online">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/iGive"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="iGive icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/iGive"><h4>iGive</h4></a><br /><a href="https://github.com/0xWDG/iGive">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +52,7 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
-**Discover something different:** [A Guide to UI Testing in Swift](https://wesleydegroot.nl/blog/ui-testing-in-swift)
+**Discover something different:** [TipKit](https://wesleydegroot.nl/blog/tipkit)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

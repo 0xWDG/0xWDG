@@ -25,17 +25,16 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-<a href="https://wesleydegroot.nl/blog/collection-algorithms-in-swift"><img src="https://wesleydegroot.nl/assets/socials/collection-algorithms-in-swift.png" alt="Useful Collection Algorithms in Swift"></a>
+<a href="https://wesleydegroot.nl/blog/sendable-in-swift"><img src="https://wesleydegroot.nl/assets/socials/sendable-in-swift.png" alt="Sendable in Swift"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Appsterdam"><img src="https://wesleydegroot.nl/assets/apps/Appsterdam.webp" alt="Appsterdam icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Appsterdam"><h4>Appsterdam</h4></a>
-<strong>Appsterdam</strong> is an extraordinary community that celebrates app makers and fosters collaboration. Here are some key points about this vibrant initiative:
+    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.webp" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
 
-1. <strong>Volunteer-Driven Co<br /><a href="https://wesleydegroot.nl/apps/Appsterdam">Read more</a></td>
+Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
   </tr>
 </table>
 
@@ -43,16 +42,16 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/iGive"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="iGive icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/iGive"><h4>iGive</h4></a><br /><a href="https://github.com/0xWDG/iGive">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/Admob-SwiftUI"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Admob-SwiftUI icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/Admob-SwiftUI"><h4>Admob-SwiftUI</h4></a>This library helps you to easily integrate the Admob SDK in your SwiftUI app. It is a wrapper around the Google Mobile Ads SDK for iOS. It provides a SwiftUI view that you can use to display banner ad<br /><a href="https://github.com/0xWDG/Admob-SwiftUI">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-[Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
+[Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [TipKit](https://wesleydegroot.nl/blog/tipkit)
+**Discover something different:** [Building iWebTools](https://wesleydegroot.nl/blog/building-iwebtools)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

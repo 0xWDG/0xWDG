@@ -31,10 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.webp" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
-
-Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/DinnerConnect"><img src="https://wesleydegroot.nl/assets/apps/DinnerConnect.webp" alt="DinnerConnect icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/DinnerConnect"><h4>DinnerConnect</h4></a>Are you tired of dining alone or always eating at the same places? DinnerConnect is here to spice up your dining experience! Our app connects you with like-minded food enthusiasts looking to share del<br /><a href="https://wesleydegroot.nl/apps/DinnerConnect">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +40,8 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/Admob-SwiftUI"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Admob-SwiftUI icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/Admob-SwiftUI"><h4>Admob-SwiftUI</h4></a>This library helps you to easily integrate the Admob SDK in your SwiftUI app. It is a wrapper around the Google Mobile Ads SDK for iOS. It provides a SwiftUI view that you can use to display banner ad<br /><a href="https://github.com/0xWDG/Admob-SwiftUI">Read more</a></td>
+    <td width="100"><a href="https://github.com/codeeditapp/CodeEdit"><img src="https://avatars.githubusercontent.com/u/101493338?v=4" alt="CodeEdit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/codeeditapp/CodeEdit"><h4>CodeEdit</h4></a>📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.<br /><a href="https://github.com/codeeditapp/CodeEdit">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +49,7 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [Building iWebTools](https://wesleydegroot.nl/blog/building-iwebtools)
+**Discover something different:** [Swift Package: PreventScreenshot](https://wesleydegroot.nl/blog/swift-package-preventscreenshot)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

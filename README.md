@@ -40,8 +40,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/codeeditapp/CodeEdit"><img src="https://avatars.githubusercontent.com/u/101493338?v=4" alt="CodeEdit icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/codeeditapp/CodeEdit"><h4>CodeEdit</h4></a>📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.<br /><a href="https://github.com/codeeditapp/CodeEdit">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/SwiftLoggerUI"><img src="https://wesleydegroot.nl/assets/avatar/avatar.webp" alt="SwiftLoggerUI icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/SwiftLoggerUI"><h4>SwiftLoggerUI</h4></a><br /><a href="https://github.com/0xWDG/SwiftLoggerUI">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +49,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [Swift Package: PreventScreenshot](https://wesleydegroot.nl/blog/swift-package-preventscreenshot)
+**Discover something different:** [Sensory feedback in SwiftUI](https://wesleydegroot.nl/blog/sensory-feedback-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

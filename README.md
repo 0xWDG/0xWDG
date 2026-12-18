@@ -31,8 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/DinnerConnect"><img src="https://wesleydegroot.nl/assets/apps/DinnerConnect.webp" alt="DinnerConnect icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/DinnerConnect"><h4>DinnerConnect</h4></a>Are you tired of dining alone or always eating at the same places? DinnerConnect is here to spice up your dining experience! Our app connects you with like-minded food enthusiasts looking to share del<br /><a href="https://wesleydegroot.nl/apps/DinnerConnect">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
+
+Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
   </tr>
 </table>
 
@@ -40,8 +42,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/SwiftLoggerUI"><img src="https://wesleydegroot.nl/assets/avatar/avatar.webp" alt="SwiftLoggerUI icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/SwiftLoggerUI"><h4>SwiftLoggerUI</h4></a><br /><a href="https://github.com/0xWDG/SwiftLoggerUI">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/PHPFramework"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PHPFramework icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/PHPFramework"><h4>PHPFramework</h4></a>A Swift framework to use the most common PHP functions (Based on PHP7)<br /><a href="https://github.com/0xWDG/PHPFramework">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +51,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [Sensory feedback in SwiftUI](https://wesleydegroot.nl/blog/sensory-feedback-in-swiftui)
+**Discover something different:** [Deep linking in SwiftUI](https://wesleydegroot.nl/blog/deep-linking-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

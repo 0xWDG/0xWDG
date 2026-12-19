@@ -31,10 +31,12 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Just-Selfie"><img src="https://wesleydegroot.nl/assets/apps/Just-Selfie.webp" alt="Just Selfie icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Just-Selfie"><h4>Just Selfie</h4></a>Do you also like to make great selfies?
+Then this is the app you're looking for!
 
-Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route">Read more</a></td>
+Select your filter, and shoot beautiful and perhaps somewhat hilarious selfies!
+Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/apps/Just-Selfie">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +44,8 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/PHPFramework"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PHPFramework icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/PHPFramework"><h4>PHPFramework</h4></a>A Swift framework to use the most common PHP functions (Based on PHP7)<br /><a href="https://github.com/0xWDG/PHPFramework">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/OnboardingKit"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="OnboardingKit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/OnboardingKit"><h4>OnboardingKit</h4></a>OnboardingKit is a SwiftUI package that helps you create onboarding experiences for your app. It provides a set of views that you can use to create a welcome screen, a what's new screen, and a set of <br /><a href="https://github.com/0xWDG/OnboardingKit">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +53,7 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [Deep linking in SwiftUI](https://wesleydegroot.nl/blog/deep-linking-in-swiftui)
+**Discover something different:** [AsyncImage in SwiftUI](https://wesleydegroot.nl/blog/asyncimage-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

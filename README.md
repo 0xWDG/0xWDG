@@ -31,12 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Just-Selfie"><img src="https://wesleydegroot.nl/assets/apps/Just-Selfie.webp" alt="Just Selfie icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Just-Selfie"><h4>Just Selfie</h4></a>Do you also like to make great selfies?
-Then this is the app you're looking for!
-
-Select your filter, and shoot beautiful and perhaps somewhat hilarious selfies!
-Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/apps/Just-Selfie">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Contact-Manager"><img src="https://wesleydegroot.nl/assets/apps/Contact-Manager.webp" alt="Contact Manager icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Contact-Manager"><h4>Contact Manager</h4></a>Contact Manager brings your contacts into one calm, useful workspace. Browse, search, and organize people with groups and smart lists; stay on top of birthdays and follow-ups; and review duplicates an<br /><a href="https://wesleydegroot.nl/apps/Contact-Manager">Read more</a></td>
   </tr>
 </table>
 
@@ -44,8 +40,8 @@ Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/ap
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/OnboardingKit"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="OnboardingKit icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/OnboardingKit"><h4>OnboardingKit</h4></a>OnboardingKit is a SwiftUI package that helps you create onboarding experiences for your app. It provides a set of views that you can use to create a welcome screen, a what's new screen, and a set of <br /><a href="https://github.com/0xWDG/OnboardingKit">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/ImagePicker"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="ImagePicker icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/ImagePicker"><h4>ImagePicker</h4></a>ImagePicker is a Swift Package to make it easy to pick images from the photo library.<br /><a href="https://github.com/0xWDG/ImagePicker">Read more</a></td>
   </tr>
 </table>
 
@@ -53,7 +49,7 @@ Wear your favorite selfie, the filters<br /><a href="https://wesleydegroot.nl/ap
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [AsyncImage in SwiftUI](https://wesleydegroot.nl/blog/asyncimage-in-swiftui)
+**Discover something different:** [Gradients in text using foregroundStyle](https://wesleydegroot.nl/blog/gradients-in-text-using-foregroundstyle)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

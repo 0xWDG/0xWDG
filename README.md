@@ -31,8 +31,11 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Contact-Manager"><img src="https://wesleydegroot.nl/assets/apps/Contact-Manager.webp" alt="Contact Manager icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Contact-Manager"><h4>Contact Manager</h4></a>Contact Manager brings your contacts into one calm, useful workspace. Browse, search, and organize people with groups and smart lists; stay on top of birthdays and follow-ups; and review duplicates an<br /><a href="https://wesleydegroot.nl/apps/Contact-Manager">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Appsterdam"><img src="https://wesleydegroot.nl/assets/apps/Appsterdam.webp" alt="Appsterdam icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Appsterdam"><h4>Appsterdam</h4></a>
+<strong>Appsterdam</strong> is an extraordinary community that celebrates app makers and fosters collaboration. Here are some key points about this vibrant initiative:
+
+1. <strong>Volunteer-Driven Co<br /><a href="https://wesleydegroot.nl/apps/Appsterdam">Read more</a></td>
   </tr>
 </table>
 
@@ -40,8 +43,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/ImagePicker"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="ImagePicker icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/ImagePicker"><h4>ImagePicker</h4></a>ImagePicker is a Swift Package to make it easy to pick images from the photo library.<br /><a href="https://github.com/0xWDG/ImagePicker">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/Meeter"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Meeter icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/Meeter"><h4>Meeter</h4></a>Meeter is a basic application, to automatically attend to meetup events.<br /><a href="https://github.com/0xWDG/Meeter">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +52,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
 
-**Discover something different:** [Gradients in text using foregroundStyle](https://wesleydegroot.nl/blog/gradients-in-text-using-foregroundstyle)
+**Discover something different:** [Actors in Swift](https://wesleydegroot.nl/blog/actors-in-swift)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

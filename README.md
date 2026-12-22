@@ -25,17 +25,16 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-<a href="https://wesleydegroot.nl/blog/sendable-in-swift"><img src="https://wesleydegroot.nl/assets/socials/sendable-in-swift.png" alt="Sendable in Swift"></a>
+<a href="https://wesleydegroot.nl/blog/formatting-dates-in-swift"><img src="https://wesleydegroot.nl/assets/socials/formatting-dates-in-swift.png" alt="Formatting Dates in Swift"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Appsterdam"><img src="https://wesleydegroot.nl/assets/apps/Appsterdam.webp" alt="Appsterdam icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Appsterdam"><h4>Appsterdam</h4></a>
-<strong>Appsterdam</strong> is an extraordinary community that celebrates app makers and fosters collaboration. Here are some key points about this vibrant initiative:
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Lucky-Stickers"><img src="https://wesleydegroot.nl/assets/apps/Lucky-Stickers.webp" alt="Lucky Stickers icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Lucky-Stickers"><h4>Lucky Stickers</h4></a>This year I got my very first dog, a York Terrier named 'Lucky'.
 
-1. <strong>Volunteer-Driven Co<br /><a href="https://wesleydegroot.nl/apps/Appsterdam">Read more</a></td>
+He brings so much joy to our family, that it inspired me to make a sticker app of him. Lucky is a very playful puppy who never sits st<br /><a href="https://wesleydegroot.nl/apps/Lucky-Stickers">Read more</a></td>
   </tr>
 </table>
 
@@ -43,16 +42,16 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/Meeter"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Meeter icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/Meeter"><h4>Meeter</h4></a>Meeter is a basic application, to automatically attend to meetup events.<br /><a href="https://github.com/0xWDG/Meeter">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/FeatureFlagKit"><img src="https://wesleydegroot.nl/assets/avatar/avatar.webp" alt="FeatureFlagKit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/FeatureFlagKit"><h4>FeatureFlagKit</h4></a><br /><a href="https://github.com/0xWDG/FeatureFlagKit">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-[Sendable in Swift](https://wesleydegroot.nl/blog/sendable-in-swift)
+[Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Actors in Swift](https://wesleydegroot.nl/blog/actors-in-swift)
+**Discover something different:** [Thermal States on iOS](https://wesleydegroot.nl/blog/thermal-states-on-ios)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

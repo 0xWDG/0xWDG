@@ -25,16 +25,16 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-<a href="https://wesleydegroot.nl/blog/formatting-dates-in-swift"><img src="https://wesleydegroot.nl/assets/socials/formatting-dates-in-swift.png" alt="Formatting Dates in Swift"></a>
+<a href="https://wesleydegroot.nl/blog/formatting-dates-in-swift" target="_blank"><img src="https://wesleydegroot.nl/assets/socials/formatting-dates-in-swift.png" alt="Formatting Dates in Swift"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.webp" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
-
-Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Apple Music 2 Discord icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank"><h4>Apple Music 2 Discord</h4></a>Display your Apple Music play status to Discord.
+With Apple Music 2 Discord you can display your current Apple Music play status to Discord.  
+It will show the song name, artist name, album name, and <br /><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +42,8 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/TimeTableView"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TimeTableView icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/TimeTableView"><h4>TimeTableView</h4></a>TimeTableView for SwiftLeeds<br /><a href="https://github.com/0xWDG/TimeTableView">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TelemetryDeck-Stats icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank"><h4>TelemetryDeck-Stats</h4></a>A Swift application for viewing and interacting with the TelemetryDeck API.<br /><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +51,7 @@ Open a catalog from the app, Finder, or the Open With m<br /><a href="https://we
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Error Handling in Swift](https://wesleydegroot.nl/blog/error-handling-in-swift)
+**Discover something different:** [Accessibility in SwiftUI](https://wesleydegroot.nl/blog/accessibility-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 
@@ -61,17 +61,3 @@ Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articl
 <a href="https://discordapp.com/users/918438083861573692" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-0xWDG-5865F2?logo=discord&style=for-the-badge&logoColor=white" alt="Message 0xWDG on Discord" /></a>
 <a href="https://twitter.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/0xWDG?logo=x&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on X" /></a>
 <a href="https://github.com/0xWDG" rel="noreferrer"><img src="https://img.shields.io/github/followers/0xWDG?logo=github&style=for-the-badge&color=3382ed&labelColor=1c1917" alt="Follow 0xWDG on GitHub" /></a>
-
-<!-- 
-# Temporary disabled
-## By the numbers
-
-<div align="center">
-  <a href="https://github.com/0xWDG">
-    <img src="https://github-readme-stats.vercel.app/api?username=0xWDG&show_icons=true&hide_border=true" alt="Wesley's GitHub statistics" />
-  </a>
-  <a href="https://github.com/0xWDG">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xWDG&layout=compact&hide_border=true" alt="Wesley's most used programming languages" />
-  </a>
-</div>
--->

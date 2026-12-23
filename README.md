@@ -31,10 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Lucky-Stickers"><img src="https://wesleydegroot.nl/assets/apps/Lucky-Stickers.webp" alt="Lucky Stickers icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Lucky-Stickers"><h4>Lucky Stickers</h4></a>This year I got my very first dog, a York Terrier named 'Lucky'.
+    <td width="100"><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><img src="https://wesleydegroot.nl/assets/apps/XCStrings-Translator.webp" alt="XCStrings Translator icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/XCStrings-Translator"><h4>XCStrings Translator</h4></a>XCStrings Translator helps macOS developers quickly translate Xcode String Catalogs (.xcstrings) using Apple’s on-device Translation framework.
 
-He brings so much joy to our family, that it inspired me to make a sticker app of him. Lucky is a very playful puppy who never sits st<br /><a href="https://wesleydegroot.nl/apps/Lucky-Stickers">Read more</a></td>
+Open a catalog from the app, Finder, or the Open With m<br /><a href="https://wesleydegroot.nl/apps/XCStrings-Translator">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +42,8 @@ He brings so much joy to our family, that it inspired me to make a sticker app o
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/FeatureFlagKit"><img src="https://wesleydegroot.nl/assets/avatar/avatar.webp" alt="FeatureFlagKit icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/FeatureFlagKit"><h4>FeatureFlagKit</h4></a><br /><a href="https://github.com/0xWDG/FeatureFlagKit">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/TimeTableView"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TimeTableView icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/TimeTableView"><h4>TimeTableView</h4></a>TimeTableView for SwiftLeeds<br /><a href="https://github.com/0xWDG/TimeTableView">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +51,7 @@ He brings so much joy to our family, that it inspired me to make a sticker app o
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Thermal States on iOS](https://wesleydegroot.nl/blog/thermal-states-on-ios)
+**Discover something different:** [Error Handling in Swift](https://wesleydegroot.nl/blog/error-handling-in-swift)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

@@ -31,10 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Apple Music 2 Discord icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank"><h4>Apple Music 2 Discord</h4></a>Display your Apple Music play status to Discord.
-With Apple Music 2 Discord you can display your current Apple Music play status to Discord.  
-It will show the song name, artist name, album name, and <br /><a href="https://wesleydegroot.nl/apps/Apple-Music-2-Discord" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="World Of Crime icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank"><h4>World Of Crime</h4></a>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +40,8 @@ It will show the song name, artist name, album name, and <br /><a href="https://
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TelemetryDeck-Stats icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank"><h4>TelemetryDeck-Stats</h4></a>A Swift application for viewing and interacting with the TelemetryDeck API.<br /><a href="https://github.com/0xWDG/TelemetryDeck-Stats" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/Meeter" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Meeter icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/Meeter" target="_blank"><h4>Meeter</h4></a>Meeter is a basic application, to automatically attend to meetup events.<br /><a href="https://github.com/0xWDG/Meeter" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +49,7 @@ It will show the song name, artist name, album name, and <br /><a href="https://
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Accessibility in SwiftUI](https://wesleydegroot.nl/blog/accessibility-in-swiftui)
+**Discover something different:** [Aurora Editor](https://wesleydegroot.nl/blog/aurora-editor)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

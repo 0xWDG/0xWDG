@@ -31,8 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="World Of Crime icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank"><h4>World Of Crime</h4></a>World of Crime is a text-based role-playing game (RPG) that immerses players in a world of crime and adventure. In this game, players take on the role of a criminal and navigate through various challe<br /><a href="https://wesleydegroot.nl/apps/World-Of-Crime" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
+
+Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -40,8 +42,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/Meeter" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Meeter icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/Meeter" target="_blank"><h4>Meeter</h4></a>Meeter is a basic application, to automatically attend to meetup events.<br /><a href="https://github.com/0xWDG/Meeter" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/quacky.nl" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="quacky.nl icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/quacky.nl" target="_blank"><h4>quacky.nl</h4></a>can we make a website which quacks? 🦆 YES!<br /><a href="https://github.com/0xWDG/quacky.nl" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +51,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Aurora Editor](https://wesleydegroot.nl/blog/aurora-editor)
+**Discover something different:** [@Environment variables](https://wesleydegroot.nl/blog/@environment)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

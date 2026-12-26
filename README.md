@@ -31,10 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Surprise-Route.webp" alt="Surprise Route icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank"><h4>Surprise Route</h4></a>Surprise Route Generator – Discover New Adventures!
-
-Transform your routine walks or runs into thrilling adventures with the Surprise Route Generator app. Tired of the same path? Whether you're aiming<br /><a href="https://wesleydegroot.nl/apps/Surprise-Route" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Contact-Manager.webp" alt="Contact Manager icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank"><h4>Contact Manager</h4></a>Contact Manager brings your contacts into one calm, useful workspace. Browse, search, and organize people with groups and smart lists; stay on top of birthdays and follow-ups; and review duplicates an<br /><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +40,8 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/quacky.nl" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="quacky.nl icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/quacky.nl" target="_blank"><h4>quacky.nl</h4></a>can we make a website which quacks? 🦆 YES!<br /><a href="https://github.com/0xWDG/quacky.nl" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/Translate" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Translate icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/Translate" target="_blank"><h4>Translate</h4></a>translate is a native macOS command-line translator powered by Apple’s on-device Translation framework.<br /><a href="https://github.com/0xWDG/Translate" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +49,7 @@ Transform your routine walks or runs into thrilling adventures with the Surprise
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [@Environment variables](https://wesleydegroot.nl/blog/@environment)
+**Discover something different:** [Appril Festival 2024](https://wesleydegroot.nl/blog/appril-festival-2024)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

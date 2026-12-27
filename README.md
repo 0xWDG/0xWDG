@@ -31,8 +31,10 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Contact-Manager.webp" alt="Contact Manager icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank"><h4>Contact Manager</h4></a>Contact Manager brings your contacts into one calm, useful workspace. Browse, search, and organize people with groups and smart lists; stay on top of birthdays and follow-ups; and review duplicates an<br /><a href="https://wesleydegroot.nl/apps/Contact-Manager" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Image-Actions.webp" alt="Image Actions icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank"><h4>Image Actions</h4></a>Image Actions is a fast, simple way to transform your images using Shortcuts.
+
+Create powerful image workflows you can run with a tap, a widget, or an automation. Instead of opening an editor every ti<br /><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -40,8 +42,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/Translate" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="Translate icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/Translate" target="_blank"><h4>Translate</h4></a>translate is a native macOS command-line translator powered by Apple’s on-device Translation framework.<br /><a href="https://github.com/0xWDG/Translate" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/text-transformer" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="text-transformer icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/text-transformer" target="_blank"><h4>text-transformer</h4></a>Simple HTML/Javascript text transformer<br /><a href="https://github.com/0xWDG/text-transformer" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -49,7 +51,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Appril Festival 2024](https://wesleydegroot.nl/blog/appril-festival-2024)
+**Discover something different:** [Swift Package: XCUITestHelper](https://wesleydegroot.nl/blog/swift-package-xcuitesthelper)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

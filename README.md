@@ -31,10 +31,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Image-Actions.webp" alt="Image Actions icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank"><h4>Image Actions</h4></a>Image Actions is a fast, simple way to transform your images using Shortcuts.
-
-Create powerful image workflows you can run with a tap, a widget, or an automation. Instead of opening an editor every ti<br /><a href="https://wesleydegroot.nl/apps/Image-Actions" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Traintrack Game icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank"><h4>Traintrack Game</h4></a>Traintrack Game is a strategic puzzle game where players build and manage railway networks. Players must connect stations efficiently, manage resources, and optimize train schedules to achieve high sc<br /><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -42,8 +40,8 @@ Create powerful image workflows you can run with a tap, a widget, or an automati
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/text-transformer" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="text-transformer icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/text-transformer" target="_blank"><h4>text-transformer</h4></a>Simple HTML/Javascript text transformer<br /><a href="https://github.com/0xWDG/text-transformer" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank"><img src="https://avatars.githubusercontent.com/u/35942988?v=4" alt="SwiftOniguruma icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank"><h4>SwiftOniguruma</h4></a><br /><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -51,7 +49,7 @@ Create powerful image workflows you can run with a tap, a widget, or an automati
 
 [Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
 
-**Discover something different:** [Swift Package: XCUITestHelper](https://wesleydegroot.nl/blog/swift-package-xcuitesthelper)
+**Discover something different:** [Enhancing SwiftUI with CachedAsyncImage](https://wesleydegroot.nl/blog/swift-package-cachedasyncimage)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

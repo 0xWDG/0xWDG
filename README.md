@@ -25,14 +25,20 @@ struct Wesley {
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
 
-<a href="https://wesleydegroot.nl/blog/formatting-dates-in-swift" target="_blank"><img src="https://wesleydegroot.nl/assets/socials/formatting-dates-in-swift.png" alt="Formatting Dates in Swift"></a>
+<a href="https://wesleydegroot.nl/blog/swift-macros" target="_blank"><img src="https://wesleydegroot.nl/assets/socials/swift-macros.png" alt="Getting Started with Swift Macros"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Traintrack Game icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank"><h4>Traintrack Game</h4></a>Traintrack Game is a strategic puzzle game where players build and manage railway networks. Players must connect stations efficiently, manage resources, and optimize train schedules to achieve high sc<br /><a href="https://wesleydegroot.nl/apps/Traintrack-Game" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Electrical-Symbols-Stickers.webp" alt="Electrical Symbols Stickers icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank"><h4>Electrical Symbols Stickers</h4></a>The best electrical symbol stickers!
+
+Do you use electrical drawings a lot?
+Do you know how to fix the plug?
+This sticker pack is designed for all electrical engineers!
+
+Share symbols, help others wit<br /><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -40,16 +46,16 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank"><img src="https://avatars.githubusercontent.com/u/35942988?v=4" alt="SwiftOniguruma icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank"><h4>SwiftOniguruma</h4></a><br /><a href="https://github.com/thecoolwinter/SwiftOniguruma" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/TemplateParser" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TemplateParser icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/TemplateParser" target="_blank"><h4>TemplateParser</h4></a>Opensource @ WDGWV<br /><a href="https://github.com/0xWDG/TemplateParser" target="_blank">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-[Formatting Dates in Swift](https://wesleydegroot.nl/blog/formatting-dates-in-swift)
+[Getting Started with Swift Macros](https://wesleydegroot.nl/blog/swift-macros)
 
-**Discover something different:** [Enhancing SwiftUI with CachedAsyncImage](https://wesleydegroot.nl/blog/swift-package-cachedasyncimage)
+**Discover something different:** [Supporting Reduced Motion accessibility setting in SwiftUI](https://wesleydegroot.nl/blog/supporting-reduced-motion-accessibility-setting-in-swiftui)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

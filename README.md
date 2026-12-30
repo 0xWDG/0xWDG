@@ -31,14 +31,16 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Electrical-Symbols-Stickers.webp" alt="Electrical Symbols Stickers icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank"><h4>Electrical Symbols Stickers</h4></a>The best electrical symbol stickers!
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Tools-Stickers.webp" alt="Tools Stickers icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank"><h4>Tools Stickers</h4></a>Hardware Tools!
 
-Do you use electrical drawings a lot?
-Do you know how to fix the plug?
-This sticker pack is designed for all electrical engineers!
+FRIEND: Hey, can you hand me the pliers?
+YOU: What?
+FRIEND: The pliers!
+YOU: Which ones are the pliers?
 
-Share symbols, help others wit<br /><a href="https://wesleydegroot.nl/apps/Electrical-Symbols-Stickers" target="_blank">Read more</a></td>
+Have you ever had this conversation?
+Here is a new way to communicate what you<br /><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -46,8 +48,8 @@ Share symbols, help others wit<br /><a href="https://wesleydegroot.nl/apps/Elect
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/TemplateParser" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TemplateParser icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/TemplateParser" target="_blank"><h4>TemplateParser</h4></a>Opensource @ WDGWV<br /><a href="https://github.com/0xWDG/TemplateParser" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/build-documentation" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="build-documentation icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/build-documentation" target="_blank"><h4>build-documentation</h4></a>The Swift Package Documentation Generator GitHub Action generates documentation for a Swift package using docc.build-documentation test<br /><a href="https://github.com/0xWDG/build-documentation" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -55,7 +57,7 @@ Share symbols, help others wit<br /><a href="https://wesleydegroot.nl/apps/Elect
 
 [Getting Started with Swift Macros](https://wesleydegroot.nl/blog/swift-macros)
 
-**Discover something different:** [Supporting Reduced Motion accessibility setting in SwiftUI](https://wesleydegroot.nl/blog/supporting-reduced-motion-accessibility-setting-in-swiftui)
+**Discover something different:** [Combine Framework Essentials](https://wesleydegroot.nl/blog/combine-framework-essentials)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

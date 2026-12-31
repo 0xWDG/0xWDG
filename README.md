@@ -21,26 +21,27 @@ struct Wesley {
 }
 ```
 -->
+
+<img src="Rainbow.gif" alt="Rainbow" /><br>
+<div align="center">
+
 <img src="https://gitpassport.com/card/passport.svg?user=0xWDG&theme=midnight" alt="Passport" />
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
+</div>
 
-<a href="https://wesleydegroot.nl/blog/swift-macros" target="_blank"><img src="https://wesleydegroot.nl/assets/socials/swift-macros.png" alt="Getting Started with Swift Macros"></a>
+<img src="Rainbow.gif" alt="Rainbow" /><br>
+
+<a href="https://wesleydegroot.nl/blog/its-a-wrap-2026" target="_blank"><img src="https://wesleydegroot.nl/assets/socials/its-a-wrap-2026.png" alt="It's a wrap (2026)"></a>
 
 ## Featured app
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Tools-Stickers.webp" alt="Tools Stickers icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank"><h4>Tools Stickers</h4></a>Hardware Tools!
+    <td width="100"><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/PopArt-Stickers.webp" alt="PopArt Stickers icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank"><h4>PopArt Stickers</h4></a>Pop Art is a style of art based on simple, bold images of everyday items, such as soup cans, painted in bright colors, which began in the 1950s in the UK and US.
 
-FRIEND: Hey, can you hand me the pliers?
-YOU: What?
-FRIEND: The pliers!
-YOU: Which ones are the pliers?
-
-Have you ever had this conversation?
-Here is a new way to communicate what you<br /><a href="https://wesleydegroot.nl/apps/Tools-Stickers" target="_blank">Read more</a></td>
+Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -48,16 +49,16 @@ Here is a new way to communicate what you<br /><a href="https://wesleydegroot.nl
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/build-documentation" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="build-documentation icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/build-documentation" target="_blank"><h4>build-documentation</h4></a>The Swift Package Documentation Generator GitHub Action generates documentation for a Swift package using docc.build-documentation test<br /><a href="https://github.com/0xWDG/build-documentation" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/TimeTableView" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TimeTableView icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/TimeTableView" target="_blank"><h4>TimeTableView</h4></a>TimeTableView for SwiftLeeds<br /><a href="https://github.com/0xWDG/TimeTableView" target="_blank">Read more</a></td>
   </tr>
 </table>
 
 ## From the blog
 
-[Getting Started with Swift Macros](https://wesleydegroot.nl/blog/swift-macros)
+[It's a wrap (2026)](https://wesleydegroot.nl/blog/its-a-wrap-2026)
 
-**Discover something different:** [Combine Framework Essentials](https://wesleydegroot.nl/blog/combine-framework-essentials)
+**Discover something different:** [SwiftUI Animation Curves and Timing](https://wesleydegroot.nl/blog/swiftui-animation-curves-and-timing)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

@@ -49,8 +49,8 @@ Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/app
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/TimeTableView" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="TimeTableView icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/TimeTableView" target="_blank"><h4>TimeTableView</h4></a>TimeTableView for SwiftLeeds<br /><a href="https://github.com/0xWDG/TimeTableView" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PreventScreenshot icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank"><h4>PreventScreenshot</h4></a>This package adds a modifier to your SwiftUI elements to prevent screenshots. This is useful for apps that display sensitive information and want to prevent users from taking screenshots.<br /><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -58,7 +58,7 @@ Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/app
 
 [It's a wrap (2026)](https://wesleydegroot.nl/blog/its-a-wrap-2026)
 
-**Discover something different:** [SwiftUI Animation Curves and Timing](https://wesleydegroot.nl/blog/swiftui-animation-curves-and-timing)
+**Discover something different:** [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

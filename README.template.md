@@ -21,9 +21,16 @@ struct Wesley {
 }
 ```
 -->
+
+<img src="Rainbow.gif" alt="Rainbow" /><br>
+<div align="center">
+
 <img src="https://gitpassport.com/card/passport.svg?user=0xWDG&theme=midnight" alt="Passport" />
 
 I enjoy creating polished applications, useful developer tools, and practical Swift resources. If you are here to explore an idea, collaborate on open source, or learn something new, you are in the right place.
+</div>
+
+<img src="Rainbow.gif" alt="Rainbow" /><br>
 
 <a href="{{BLOG_URL}}" target="_blank"><img src="{{BLOG_SOCIAL_IMAGE}}" alt="{{BLOG_TITLE}}"></a>
 

@@ -38,10 +38,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/PopArt-Stickers.webp" alt="PopArt Stickers icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank"><h4>PopArt Stickers</h4></a>Pop Art is a style of art based on simple, bold images of everyday items, such as soup cans, painted in bright colors, which began in the 1950s in the UK and US.
-
-Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/apps/PopArt-Stickers" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Railmazing icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank"><h4>Railmazing</h4></a>Traintrack Game is a strategic puzzle game where players build and manage railway networks. Players must connect stations efficiently, manage resources, and optimize train schedules to achieve high sc<br /><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -49,8 +47,8 @@ Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/app
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="PreventScreenshot icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank"><h4>PreventScreenshot</h4></a>This package adds a modifier to your SwiftUI elements to prevent screenshots. This is useful for apps that display sensitive information and want to prevent users from taking screenshots.<br /><a href="https://github.com/0xWDG/PreventScreenshot" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/SwiftExtras" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="SwiftExtras icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/SwiftExtras" target="_blank"><h4>SwiftExtras</h4></a>SwiftExtras is a Swift Package containing Extensions and Helpers for Swift which I use on a regular basis, or find useful.<br /><a href="https://github.com/0xWDG/SwiftExtras" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -58,7 +56,7 @@ Pop Art artists, like Andy Warhol and<br /><a href="https://wesleydegroot.nl/app
 
 [It's a wrap (2026)](https://wesleydegroot.nl/blog/its-a-wrap-2026)
 
-**Discover something different:** [Useful Collection Algorithms in Swift](https://wesleydegroot.nl/blog/collection-algorithms-in-swift)
+**Discover something different:** [NumberFormatter](https://wesleydegroot.nl/blog/numberformatter)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 

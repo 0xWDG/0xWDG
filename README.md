@@ -38,8 +38,11 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/default.webp" alt="Railmazing icon" width="100" height="100" /></a></td>
-    <td><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank"><h4>Railmazing</h4></a>Traintrack Game is a strategic puzzle game where players build and manage railway networks. Players must connect stations efficiently, manage resources, and optimize train schedules to achieve high sc<br /><a href="https://wesleydegroot.nl/apps/Railmazing" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://wesleydegroot.nl/apps/Appsterdam" target="_blank"><img src="https://wesleydegroot.nl/assets/apps/Appsterdam.webp" alt="Appsterdam icon" width="100" height="100" /></a></td>
+    <td><a href="https://wesleydegroot.nl/apps/Appsterdam" target="_blank"><h4>Appsterdam</h4></a>
+<strong>Appsterdam</strong> is an extraordinary community that celebrates app makers and fosters collaboration. Here are some key points about this vibrant initiative:
+
+1. <strong>Volunteer-Driven Co<br /><a href="https://wesleydegroot.nl/apps/Appsterdam" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -47,8 +50,8 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 <table>
   <tr>
-    <td width="100"><a href="https://github.com/0xWDG/SwiftExtras" target="_blank"><img src="https://avatars.githubusercontent.com/u/1290461?v=4" alt="SwiftExtras icon" width="100" height="100" /></a></td>
-    <td><a href="https://github.com/0xWDG/SwiftExtras" target="_blank"><h4>SwiftExtras</h4></a>SwiftExtras is a Swift Package containing Extensions and Helpers for Swift which I use on a regular basis, or find useful.<br /><a href="https://github.com/0xWDG/SwiftExtras" target="_blank">Read more</a></td>
+    <td width="100"><a href="https://github.com/0xWDG/FeatureFlagKit" target="_blank"><img src="https://wesleydegroot.nl/assets/avatar/avatar.webp" alt="FeatureFlagKit icon" width="100" height="100" /></a></td>
+    <td><a href="https://github.com/0xWDG/FeatureFlagKit" target="_blank"><h4>FeatureFlagKit</h4></a><br /><a href="https://github.com/0xWDG/FeatureFlagKit" target="_blank">Read more</a></td>
   </tr>
 </table>
 
@@ -56,7 +59,7 @@ I enjoy creating polished applications, useful developer tools, and practical Sw
 
 [It's a wrap (2026)](https://wesleydegroot.nl/blog/its-a-wrap-2026)
 
-**Discover something different:** [NumberFormatter](https://wesleydegroot.nl/blog/numberformatter)
+**Discover something different:** [NavigationStack](https://wesleydegroot.nl/blog/navigationstack)
 
 Interested in Swift? [Browse my blog](https://wesleydegroot.nl/blog/) for articles, experiments, and practical notes.
 
